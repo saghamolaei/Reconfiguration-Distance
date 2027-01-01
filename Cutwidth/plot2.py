@@ -205,7 +205,7 @@ ax.plot(
 
 ax.set_yscale("log")
 ax.set_xlabel(f"Cutwidth")
-ax.set_ylabel("Reconfiguration distance / path vertices")
+ax.set_ylabel("DFS expansions per path vertex (log scale)")
 ax.set_title(f"Learned empirical upper bound (c = {base:.4f})")
 
 ax.grid(True, which="both", alpha=0.3)
